@@ -1,0 +1,31 @@
+body {
+    margin: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.avatar {
+    width: 150px;
+    border-radius: 10px;
+}
+
+.card {
+    width: 400px;
+    margin: 100px auto 0;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color: #432818;
+    background: #dda15e;
+    border-left: 8px solid #bc6c25;
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px #917556;
+}
+
+.card:hover {
+    background: #da627d;
+    border-bottom: 8px solid #a53860;
+    color: #450920;
+    border-left: none;
+    flex-direction: row-reverse;
+}
